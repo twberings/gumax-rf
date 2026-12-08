@@ -1,0 +1,11 @@
+{
+  "domain": "gumax_rf",
+  "name": "Gumax RF",
+  "codeowners": [],
+  "version": "0.1.0",
+  "config_flow": true,
+  "dependencies": [
+    "radio_frequency"
+  ],
+  "iot_class": "assumed_state"
+}

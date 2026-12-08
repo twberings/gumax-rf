@@ -1,0 +1,16 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Gumax RF",
+        "description": "Choose the radio frequency transmitter to send commands with.",
+        "data": {
+          "transmitter": "Transmitter"
+        }
+      }
+    },
+    "abort": {
+      "no_transmitters": "No compatible radio frequency transmitter was found."
+    }
+  }
+}
